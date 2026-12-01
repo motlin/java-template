@@ -1,0 +1,8 @@
+{
+	"name": "mise-npm-install",
+	"private": true,
+	"dependencies":
+	{
+		"prettier-java-next-line": "2.11.5"
+	}
+}
